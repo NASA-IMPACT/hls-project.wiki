@@ -1,8 +1,8 @@
 The HLS project has a number of datasets that we use for understanding and validating changes to the HLS atmospheric correction algorithm components within the pipeline. We can distinguish between two types of validation testing:
 
 1. Absolute accuracy against a "truth" reference
-    - Goal: compare LaSRC performance against estimated atmospheric parameters or surface reflectance over an AERONET site
-    - Example: the ACIX-II intercomparison exercise ([Doxani et al, 2023](https://doi.org/10.1016/j.rse.2022.113412))
+    - Goal: compare LaSRC performance against estimated atmospheric parameters or surface reflectance from something we can consider as the "truth"
+    - Example: the ACIX-II intercomparison exercise ([Doxani et al, 2023](https://doi.org/10.1016/j.rse.2022.113412)) compared LaSRC against estimates from AERONET sites
 2. Relative accuracy against a baseline of performance
     - Goal: compare LaSRC performance from one version against another to evaluate changes in the algorithm, the implementation (code), or the input ancillary data.
     - Example: relative comparison testing in the C-to-Rust port for [Landsat](https://github.com/NASA-IMPACT/espa-surface-reflectance/pull/24) and [Sentinel-2](https://github.com/NASA-IMPACT/espa-surface-reflectance/pull/27)
