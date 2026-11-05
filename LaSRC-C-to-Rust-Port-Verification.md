@@ -9,6 +9,15 @@ While the HLS team did reduce some of the technical debt and reduced some risk t
 - The Rust compiler helps catch errors like memory safety issues and provides useful feedback. Tools like `rust_analyzer` easily integrate into code editors to assist programmers
 - Rust is a modern language with higher level "zero cost abstractions" and excellent documentation, making it an attractive language for growing the community developing the LaSRC implementation
 
+These benefits of the Rust language make it an attractive choice for long term maintenance and continued development of the LaSRC algorithm as we consider implementing roadmap features or fixes, including:
+
+- Performance optimizations to reduce runtime and memory requirements, thereby reducing HLS project costs
+- Bug fixes
+- Improving scientific accuracy of the algorithm, including reverting simplifications made in the C code to reduce the runtime.
+- Supporting new auxiliary datasets that provide water vapor and ozone inputs
+- Running the Sentinel-2 correction at the HLS product's 30m resolution, instead of running 9x the pixels at 10m and resampling afterwards
+- Supporting other satellites
+
 ## Methods
 
 The HLS team ported the LaSRC code from C to Rust using human-in-the-loop LLM assistance in the ["refactor" branch of the espa-surface-reflectance](https://github.com/NASA-IMPACT/espa-surface-reflectance/tree/refactor) repository. The team did an initial, subagent-driven port of the C code by comparing the outputs against C code outputs for a small subset of Sentinel-2 and Landsat granules that were chosen for their quick runtimes. This initial effort reproduced the results from the C code for the vast majority of pixels in the example granules.
