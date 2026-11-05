@@ -25,17 +25,17 @@ The following results were generated using verification notebooks [2] developed 
 
 Pull request: https://github.com/NASA-IMPACT/espa-surface-reflectance/pull/24
 
-<img width="2683" height="2300" alt="image" src="https://github.com/user-attachments/assets/ebca9c5e-08ef-4331-b5e2-20aa66819f1b" />
+<img width="2683" alt="image" src="https://github.com/user-attachments/assets/ebca9c5e-08ef-4331-b5e2-20aa66819f1b" />
 
-<img width="1485" height="880" alt="image" src="https://github.com/user-attachments/assets/c02d3aad-2a4d-4683-8b3b-3691446aad5f" />
+<img width="1485" alt="image" src="https://github.com/user-attachments/assets/c02d3aad-2a4d-4683-8b3b-3691446aad5f" />
 
 ### Sentinel-2
 
 Pull request: https://github.com/NASA-IMPACT/espa-surface-reflectance/pull/27
 
-<img width="2680" height="2300" alt="image" src="https://github.com/user-attachments/assets/c9c01ead-ddda-40c3-8462-e8607a2153cb" />
+<img width="2680" alt="image" src="https://github.com/user-attachments/assets/c9c01ead-ddda-40c3-8462-e8607a2153cb" />
 
-<img width="1807" height="880" alt="image" src="https://github.com/user-attachments/assets/c16c334a-34f6-47e2-801a-7a62aaef778c" />
+<img width="1807" alt="image" src="https://github.com/user-attachments/assets/c16c334a-34f6-47e2-801a-7a62aaef778c" />
 
 ## References
 
